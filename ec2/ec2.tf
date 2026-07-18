@@ -4,7 +4,7 @@ resource "aws_instance" "example" {
   vpc_security_group_ids = [aws_security_group.allow_tls.id]
 
   tags = {
-    Name = "terraform"
+    Name = "TF-server-1"
     project = "Roboshop"
   }
 }
